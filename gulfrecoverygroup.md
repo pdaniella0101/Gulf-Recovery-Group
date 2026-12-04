@@ -3,7 +3,7 @@
 </h1>
 
 <p align="center">
-  <img src="{{ '/ar1.jpeg' | relative_url }}"
+  <img src="ar1.jpeg'"
        alt="نطاق الترخيص المالي"
        width="700">
 </p>
